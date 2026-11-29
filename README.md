@@ -201,3 +201,29 @@ experimentação e segurança defensiva.
 ---
 
 Developed by Rodrigo Brizola | 2026
+
+---
+
+## Dashboard de Segurança Cibernética
+
+Interface interativa desenvolvida com Python, Streamlit, Pandas e Plotly para análise e visualização de eventos de segurança.
+
+### Visão geral — Security Overview
+
+![Security Dashboard](docs/dashboard.png)
+
+### Alertas e relatórios — Security Alerts
+
+![Security Alerts](docs/dashboard-1.png)
+
+### Funcionalidades do Dashboard
+
+- Indicadores de segurança (KPIs).
+- Análise de tentativas de autenticação.
+- Identificação de padrões suspeitos.
+- Classificação heurística de endereços IP.
+- Gráficos interativos.
+- Filtros de classificação.
+- Exportação de relatórios CSV.
+
+> Projeto educacional de segurança cibernética desenvolvido com dados sintéticos e análise offline.
