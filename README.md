@@ -1,6 +1,3 @@
-
-# 🛡️ Python Security Log Analyzer
-
 # 🛡️ Python Security Log Analyzer
 
 [![Python Security CI](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml)
