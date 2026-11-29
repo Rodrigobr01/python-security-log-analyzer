@@ -1,0 +1,51 @@
+# Changelog
+
+All notable changes to this project will be documented
+in this file.
+
+## [3.0.0] - 2026-11-29
+
+### Added
+
+- Security Engine 2.0.
+- Sliding window detection algorithm.
+- Configurable detection threshold.
+- Configurable detection time window.
+- Ten additional automated tests.
+- Improved exception handling.
+- Atomic CSV report replacement.
+- Chronological event processing.
+
+### Changed
+
+- Refactored security analysis architecture.
+- Improved suspicious IP classification.
+- Expanded automated tests from 8 to 18.
+
+## [2.0.0]
+
+### Added
+
+- Interactive Streamlit dashboard.
+- Security indicators and metrics.
+- Plotly charts.
+- IP classification filters.
+- CSV report download.
+
+## [1.1.0]
+
+### Added
+
+- IP address validation.
+- Timestamp validation.
+- Invalid record detection.
+- CSV report generation.
+
+## [1.0.0]
+
+### Added
+
+- Initial Python security log analyzer.
+- Authentication event analysis.
+- Failed login detection.
+- Suspicious IP identification.

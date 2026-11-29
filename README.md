@@ -231,3 +231,66 @@ Interface interativa desenvolvida com Python, Streamlit, Pandas e Plotly para an
 - Exportação de relatórios CSV.
 
 > Projeto educacional de segurança cibernética desenvolvido com dados sintéticos e análise offline.
+---
+
+## Security Engine 2.0
+
+### Project Version 3.0.0
+
+A nova versão introduz melhorias na arquitetura,
+na detecção de eventos suspeitos e na qualidade do software.
+
+### Melhorias implementadas
+
+- Detecção temporal utilizando Sliding Window.
+- Limite de tentativas configurável no código.
+- Janela temporal configurável no código.
+- Validação de endereços IPv4 e IPv6.
+- Ordenação cronológica dos eventos.
+- Tratamento de exceções.
+- Substituição atômica do relatório CSV.
+- Arquitetura modular.
+- 18 testes automatizados.
+- Integração contínua com GitHub Actions.
+- Licenciamento Open Source MIT.
+
+### Regras de detecção
+
+| Parâmetro | Configuração |
+|---|---|
+| Limite de falhas | 5 tentativas |
+| Janela temporal | 5 minutos |
+| Algoritmo | Sliding Window |
+| Estrutura de dados | Deque |
+| Classificação | Heurística |
+
+### Quality Assurance
+
+| Indicador | Resultado local |
+|---|---|
+| Testes automatizados | 18 |
+| Testes aprovados | 18 |
+| Testes reprovados | 0 |
+| Taxa de aprovação | 100% |
+
+### Limitações
+
+- Processamento offline.
+- Utilização de logs sintéticos.
+- Detecção baseada em regras heurísticas.
+- Processamento dos eventos em memória.
+- Não possui monitoramento em tempo real.
+- Integração AWS ainda não implementada.
+
+### Cloud Integration Roadmap
+
+- [ ] AWS IAM
+- [ ] Amazon S3
+- [ ] AWS SDK for Python (Boto3)
+- [ ] Amazon CloudWatch
+- [ ] Cloud Architecture Documentation
+
+### License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
