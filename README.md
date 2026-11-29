@@ -3,6 +3,8 @@
 
 [![Python Security CI](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
 ![Version](https://img.shields.io/badge/Version-2.0-green)
