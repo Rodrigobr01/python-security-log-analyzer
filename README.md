@@ -1,15 +1,18 @@
 
 # 🛡️ Python Security Log Analyzer
 
-[![Python Security CI](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml)
+# 🛡️ Python Security Log Analyzer
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python Security CI](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rodrigobr01/python-security-log-analyzer/actions/workflows/ci.yml)
 
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
-![Version](https://img.shields.io/badge/Version-2.0-green)
-![Tests](https://img.shields.io/badge/Tests-8%2F8-success)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+![Version](https://img.shields.io/badge/Version-3.0.0-blue)
+![Security Engine](https://img.shields.io/badge/Security_Engine-2.0-purple)
+![Tests](https://img.shields.io/badge/Tests-18%2F18-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Status](https://img.shields.io/badge/Status-Active_Development-orange)
+![AWS](https://img.shields.io/badge/AWS-Planned-lightgrey)
 
 ## 📌 Sobre o projeto
 
