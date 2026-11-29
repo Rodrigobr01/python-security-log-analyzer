@@ -1,0 +1,203 @@
+
+# 🛡️ Python Security Log Analyzer
+
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![Version](https://img.shields.io/badge/Version-2.0-green)
+![Tests](https://img.shields.io/badge/Tests-8%2F8-success)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
+## 📌 Sobre o projeto
+
+Projeto educacional de cibersegurança defensiva,
+desenvolvido para analisar registros de autenticação,
+identificar padrões suspeitos e apresentar indicadores
+de segurança em um dashboard interativo.
+
+O objetivo é aplicar conhecimentos de programação,
+infraestrutura de TI, análise de dados, segurança da
+informação e computação em nuvem.
+
+## 🎯 Funcionalidades
+
+- Leitura e processamento de logs de autenticação.
+- Validação de endereços IPv4 e IPv6.
+- Validação de datas e horários.
+- Identificação de registros inválidos.
+- Contagem de falhas de autenticação por IP.
+- Identificação de possíveis ataques de força bruta.
+- Geração automática de relatórios CSV.
+- Dashboard interativo.
+- Gráficos de indicadores de segurança.
+- Filtros de classificação.
+- Download de relatórios.
+- Testes automatizados.
+
+## 🛠️ Tecnologias utilizadas
+
+- Python
+- Streamlit
+- Pandas
+- Plotly
+- Unittest
+- Git
+- GitHub
+- Visual Studio Code
+
+## 🏗️ Arquitetura
+
+    Security Logs
+          |
+          v
+    Python Log Analyzer
+          |
+          v
+    Input Validation
+          |
+          v
+    Threat Detection
+          |
+          v
+    CSV Security Report
+          |
+          v
+    Streamlit Dashboard
+
+## 📂 Estrutura do projeto
+
+    python-security-log-analyzer/
+    |
+    |-- docs/
+    |-- logs/
+    |   |-- access.log
+    |-- reports/
+    |   |-- security_report.csv
+    |-- src/
+    |   |-- analyzer.py
+    |   |-- dashboard.py
+    |-- tests/
+    |   |-- test_analyzer.py
+    |-- .gitignore
+    |-- README.md
+    |-- requirements.txt
+
+O relatório CSV é gerado durante a execução
+e não é armazenado no repositório.
+
+## 🚀 Instalação no Windows
+
+Clonar o repositório após sua publicação:
+
+    git clone https://github.com/Rodrigobr01/python-security-log-analyzer.git
+
+Acessar o diretório:
+
+    cd python-security-log-analyzer
+
+Criar o ambiente virtual:
+
+    python -m venv .venv
+
+Ativar o ambiente virtual:
+
+    .venv\Scripts\activate.bat
+
+Instalar as dependências:
+
+    python -m pip install -r requirements.txt
+
+## ▶️ Executar o analisador
+
+    python src/analyzer.py
+
+## 📊 Executar o dashboard
+
+    python -m streamlit run src/dashboard.py --server.address 127.0.0.1
+
+Acessar pelo navegador:
+
+    http://127.0.0.1:8501
+
+## 🧪 Testes automatizados
+
+    python -m unittest discover -s tests -v
+
+Resultado validado:
+
+| Indicador | Resultado |
+|---|---:|
+| Testes executados | 8 |
+| Testes aprovados | 8 |
+| Testes reprovados | 0 |
+| Taxa de aprovação | 100% |
+
+## 📈 Resultados da simulação
+
+| Indicador | Resultado |
+|---|---:|
+| Registros recebidos | 17 |
+| Eventos válidos | 13 |
+| Logins bem-sucedidos | 3 |
+| Falhas de autenticação | 10 |
+| Registros inválidos | 4 |
+| IPs suspeitos | 2 |
+| Taxa de falhas | 76,9% |
+
+## 🔒 Critério de detecção
+
+Um endereço IP é classificado como suspeito
+quando apresenta cinco ou mais falhas de
+autenticação no conjunto de registros analisado.
+
+Essa classificação representa um alerta
+heurístico, não a confirmação de um ataque.
+
+## ⚠️ Limitações atuais
+
+- Utilização de dados simulados.
+- Processamento offline.
+- Regra de detecção com limite fixo.
+- Ausência de janela temporal de detecção.
+- Ausência de monitoramento em tempo real.
+- Cobertura parcial de testes automatizados.
+- Tratamento incompleto de erros de gravação.
+
+## 🗺️ Roadmap
+
+- [x] Estrutura inicial do projeto
+- [x] Analisador de logs
+- [x] Validação de registros
+- [x] Detecção de padrões suspeitos
+- [x] Relatórios CSV
+- [x] Dashboard interativo
+- [x] Testes automatizados
+- [ ] Tratamento avançado de exceções
+- [ ] Detecção por janela temporal
+- [ ] Integração com Amazon S3
+- [ ] Integração com Amazon CloudWatch
+- [ ] Automação CI/CD com GitHub Actions
+
+## 👨‍💻 Autor
+
+Rodrigo Pereira Brizola
+
+Estudante de tecnologia em transição de carreira
+para Tecnologia da Informação, com interesse em
+infraestrutura, segurança, automação, análise
+de dados e Cloud Computing.
+
+GitHub:
+https://github.com/Rodrigobr01
+
+LinkedIn:
+https://www.linkedin.com/in/rodrigobrizola
+
+## 📚 Finalidade educacional
+
+Este projeto utiliza registros fictícios e foi
+desenvolvido exclusivamente para aprendizado,
+experimentação e segurança defensiva.
+
+---
+
+Developed by Rodrigo Brizola | 2026
