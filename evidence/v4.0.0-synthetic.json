@@ -1,0 +1,30 @@
+[
+  {
+    "window_minutes": 5,
+    "events_in_window": 0,
+    "failed": 0,
+    "invalid_records": 0,
+    "suspicious_ips": [],
+    "alert_count": 0
+  },
+  {
+    "window_minutes": 5,
+    "events_in_window": 5,
+    "failed": 5,
+    "invalid_records": 0,
+    "suspicious_ips": [
+      "192.0.2.10"
+    ],
+    "alert_count": 1
+  },
+  {
+    "window_minutes": 5,
+    "events_in_window": 5,
+    "failed": 5,
+    "invalid_records": 1,
+    "suspicious_ips": [
+      "192.0.2.10"
+    ],
+    "alert_count": 1
+  }
+]

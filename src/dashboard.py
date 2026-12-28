@@ -1,7 +1,7 @@
 
 # ==========================================
 # PYTHON SECURITY LOG ANALYZER
-# Dashboard Version 2.0
+# Dashboard Version 4.0.0
 # Defensive Cybersecurity Project
 # ==========================================
 
@@ -37,7 +37,7 @@ st.sidebar.info(
 )
 
 st.sidebar.markdown("### System Information")
-st.sidebar.write("Version: 2.0")
+st.sidebar.write("Version: 4.0.0")
 st.sidebar.write("Environment: Local Lab")
 st.sidebar.write("Data Source: CSV")
 st.sidebar.write("Monitoring: Offline")

@@ -1,6 +1,6 @@
 # ==========================================
 # PYTHON SECURITY LOG ANALYZER
-# Security Engine Version: 2.0
+# Security Engine Version: 4.0.0
 # Defensive Cybersecurity Project
 # ==========================================
 
@@ -23,7 +23,7 @@ REPORT_FILE = REPORT_DIR / "security_report.csv"
 THRESHOLD = 5
 WINDOW_MINUTES = 5
 
-VERSION = "2.0"
+VERSION = "4.0.0"
 
 
 # VALIDACAO DOS REGISTROS
