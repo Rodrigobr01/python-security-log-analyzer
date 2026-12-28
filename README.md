@@ -10,7 +10,7 @@ Projeto acadêmico de segurança defensiva e análise de registros de autentica�
 - Monitor somente leitura de snapshots de logs locais, com janela móvel, limite de 1 MiB e 10 mil registros por leitura; registros parciais aguardam nova leitura.
 - Demonstração sintética que acrescenta eventos inventados em diretório temporário; nenhum tráfego externo.
 - Dashboard Streamlit, artefatos JSON, cobertura do motor e monitor, Bandit, pip-audit, Trivy e contêiner não root.
-- 27 testes unitários e de integração locais (18 anteriores + 9 novos). O resultado de cada gate remoto está no workflow acima; cobertura e auditorias não devem ser inferidas da contagem de testes.
+- 34 testes unitários e de integração locais (18 anteriores + 16 novos). O resultado de cada gate remoto está no workflow acima; cobertura e auditorias não devem ser inferidas da contagem de testes.
 
 ## Executar gratuitamente
 

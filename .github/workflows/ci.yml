@@ -27,10 +27,13 @@ jobs:
           coverage xml
           coverage report --fail-under=75
       - name: Bandit medium/high gate
+        if: always()
         run: bandit -r src -ll -f json -o bandit.json
       - name: Python dependency audit
+        if: always()
         run: pip-audit -r requirements.txt --format json --output pip-audit.json
       - name: Synthetic monitoring smoke
+        if: always()
         run: python -m src.live_monitor --demo > monitoring.json
       - uses: actions/upload-artifact@v7
         if: always()
@@ -50,13 +53,10 @@ jobs:
         with:
           persist-credentials: false
       - run: docker build -t security-analyzer:ci .
-      - uses: aquasecurity/trivy-action@0.28.0
-        with:
-          image-ref: security-analyzer:ci
-          format: json
-          output: trivy.json
-          severity: HIGH,CRITICAL
-          exit-code: '1'
+      - name: Trivy HIGH/CRITICAL gate
+        run: |
+          docker save security-analyzer:ci -o image.tar
+          docker run --rm -v "$PWD:/scan:ro" aquasec/trivy:latest image --input /scan/image.tar --severity HIGH,CRITICAL --exit-code 1 --format json > trivy.json
       - name: Non-root container and synthetic demo
         run: |
           test "$(docker run --rm --entrypoint id security-analyzer:ci -u)" = 10001

@@ -1,6 +1,6 @@
 # v4.0.0 — 2026-12-27
 
-- Bounded local synthetic log monitoring and nine new tests.
+- Bounded local synthetic log monitoring and 16 new tests.
 - Coverage gate, Bandit, pip-audit and Trivy checks in CI.
 - Non-root Docker image and corrected documentation.
 
