@@ -1,3 +1,10 @@
+# v4.1.0 — 2026-12-27
+
+- Replaced Streamlit/Pandas/Plotly and their transitive dependencies with a standard-library HTTP dashboard, preserving metrics, filtering and CSV export.
+- Alpine base, upgrade packages at build, non-root UID 10001.
+- Eight dashboard tests; coverage includes all runtime modules; strict pip-audit and Trivy gates, browser-free HTTP smoke.
+- See security remediation for scope and limitations.
+
 # v4.0.0 — 2026-12-27
 
 - Bounded local synthetic log monitoring and 16 new tests.
